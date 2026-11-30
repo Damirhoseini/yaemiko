@@ -1,6 +1,6 @@
 aether://162.159.198.49:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Mas%20h2
 aether://162.159.199.243:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Mas%20h2
-aether://162.159.198.65:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Masq
-aether://162.159.198.127:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Mas%20h2%202
-aether://162.159.199.179:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net&fingerprint=firefox&psiphon=chain&psiphon_mode=auto#Mas%20ai
+aether://162.159.199.151:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Masq
+aether://162.159.199.204:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net#Mas%20h2%202
+aether://162.159.199.204:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net&fingerprint=firefox&psiphon=chain&psiphon_mode=auto#Mas%20ai
 aether://162.159.199.179:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=speedtest.net&fingerprint=go&psiphon=chain&psiphon_mode=auto#Mas%20Ai
