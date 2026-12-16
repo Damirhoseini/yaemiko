@@ -1,8 +1,6 @@
-aether://162.159.198.49:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=grok.com#Mas%20h2%20irancell
-aether://162.159.199.243:443?protocol=masque&scan=balanced&ip=v4&transport=h2#Mas%20hamrah
 aether://162.159.199.151:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=grok.com#Masq%20hamr
 aether://162.159.199.204:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=auth.openai.com#Mas%20h2%20irancell%20
-aether://162.159.199.204:443?protocol=masque&scan=balanced&ip=v4&transport=h2&sni=grok.com&fingerprint=firefox&psiphon=chain&psiphon_mode=auto&region=US#Mas%20ai%20irancell%20
-aether://162.159.199.179:443?protocol=masque&scan=balanced&ip=v4&transport=h2&fingerprint=go&psiphon=chain&psiphon_mode=auto#Mas%20Ai%20hamrah
 vless://545eba29-e2fe-47b0-988d-15313642bee9@188.114.99.0:443?path=%2Fvl%2FqKyWdHkqKSMSQIQVLQyXGZPLuG%3Fed%3D2560&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http%2F1.1&encryption=none&insecure=0&host=y9rac20c46e7y3kjsa-d3wlbzued.fwnf5fevkit9p6ehdww.workers.dev&fp=chrome&ech=nefer.lucilla.ir%2Budp%3A%2F%2F1.1.1.1&type=ws&allowInsecure=0&sni=y9rac20c46e7y3kjsa-d3wlbzued.fwnf5fevkit9p6ehdww.workers.dev#%F0%9F%87%A7%F0%9F%87%AA%20%F0%9F%87%A7%F0%9F%87%AA%20
 vless://85dede98-1d05-4776-b953-9d327f22a72a@188.114.99.0:443?path=%2Fvl%2FPrJX0KS8dFAYJ6KPSSdqNgQcvkfF%3Fed%3D2560&security=tls&dialMode=Decoy222.auto.chatgpt.com&alpn=http%2F1.1&encryption=none&insecure=0&host=8UCuOlwNw3FuS59Cg6R70kJ5358O4Ks2.m-qwKaq5u9yVo26fvduxfqAt.WORKERS.dEV&fp=firefox&ech=nefer.lucilla.ir%2Budp%3A%2F%2F1.1.1.1&type=ws&allowInsecure=0&sni=8UCuOlwNw3FuS59Cg6R70kJ5358O4Ks2.m-qwKaq5u9yVo26fvduxfqAt.WORKERS.dEV#%F0%9F%87%BA%F0%9F%87%B8%20%20gemini
+aether://162.159.195.13:908?protocol=wg&scan=balanced&ip=v4#%D8%A7%DB%8C%D8%B1%D8%A7%D9%86%D8%B3%D9%84
+aether://162.159.198.2:1701?protocol=masque&scan=balanced&ip=v4&transport=h3#%D9%87%D9%85%D8%B1%D8%A7%D9%87%20%D8%A7%D9%88%D9%84
